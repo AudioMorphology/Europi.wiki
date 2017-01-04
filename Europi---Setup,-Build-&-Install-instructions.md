@@ -18,4 +18,5 @@ Starting with a new, clean install of Raspbian, perform all the usual steps to g
 * Sudo apt-get install libopenal1 libopenal-dev automake libtool 
 
 * [Clone, build and install tslib](https://github.com/AudioMorphology/Europi/wiki/Install-and-configure-TSLIB)
+* [Clone, build and install RayLib](https://github.com/AudioMorphology/Europi/wiki/Clone-and-build-RayLib)
 
