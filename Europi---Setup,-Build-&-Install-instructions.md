@@ -17,4 +17,5 @@ Starting with a new, clean install of Raspbian, perform all the usual steps to g
   * Enable SPI and I2C
 * Sudo apt-get install libopenal1 libopenal-dev automake libtool 
 
-* Clone, Build and Install tslib
+* [Clone, build and install tslib](https://github.com/AudioMorphology/Europi/wiki/Install-and-configure-TSLIB)
+
