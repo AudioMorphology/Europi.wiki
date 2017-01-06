@@ -24,6 +24,15 @@ Install some programs we'll need later:
 
 * Sudo apt-get install i2c-tools libopenal1 libopenal-dev automake libtool 
 
+Load the Frame Buffer TFT friver:
+
+sudo nano /etc/modules-load.d/modules.conf
+
+add the following 2 lines at the end of the file:
+
+spi-bcm2835
+fbtft_device
+
 * [Clone, build and install tslib](https://github.com/AudioMorphology/Europi/wiki/Install-and-configure-TSLIB)
 * [Clone, build and install RayLib](https://github.com/AudioMorphology/Europi/wiki/Clone-and-build-RayLib)
 
