@@ -7,14 +7,21 @@ Note that the steps described below are necessary to get to a position where the
 
 ## Initial steps
 
-Starting with a new, clean install of Raspbian, perform all the usual steps to get it connected to the Internet, secured etc., I am not going to try and document that process here, as it is better to simply refer to [www.raspberrypi.org](http://raspberrypi.org). Suffice it to say that the minimal steps are:
+Starting with a new, clean install of Raspbian, perform all the usual steps to get it connected to the Internet, secured etc., I am not going to try and document that process here, as it is better to simply refer to [www.raspberrypi.org](http://raspberrypi.org). Suffice it to say that the minimal steps, starting from a new, clean install of Raspbian Jessie are:
+
+* open a terminal and type sudo raspi-config to open the Config utility
+* Expand Filesystem
+* Select Boot options, and choose Console Autologin (we don't want it booting into X all the time)
+* Select Advanced, and enable SPI and I2C
+* Finish and Reboot
+
+Make sure the Pi is connected to the Internet, then run:
 
 * sudo apt-get update
-* sudo apt-get upgrade
-* sudo raspi-config
-  * Set Locale
-  * Expand File System
-  * Enable SPI and I2C
+* sudo apt-get upgrade (this can take some time)
+
+Install some programs we'll need later:
+
 * Sudo apt-get install libopenal1 libopenal-dev automake libtool 
 
 * [Clone, build and install tslib](https://github.com/AudioMorphology/Europi/wiki/Install-and-configure-TSLIB)
