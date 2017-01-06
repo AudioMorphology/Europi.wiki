@@ -22,7 +22,7 @@ Make sure the Pi is connected to the Internet, then run:
 
 Install some programs we'll need later:
 
-* Sudo apt-get install libopenal1 libopenal-dev automake libtool 
+* Sudo apt-get install i2c-tools libopenal1 libopenal-dev automake libtool 
 
 * [Clone, build and install tslib](https://github.com/AudioMorphology/Europi/wiki/Install-and-configure-TSLIB)
 * [Clone, build and install RayLib](https://github.com/AudioMorphology/Europi/wiki/Clone-and-build-RayLib)
