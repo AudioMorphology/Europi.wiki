@@ -51,6 +51,6 @@ Add the following lines to the bottom of the file:
 avoid_warnings=1
 dtoverlay=ads7846,penirq=17,speed=1600000,xohms=100
 
-* [Clone, build and install tslib](https://github.com/AudioMorphology/Europi/wiki/Install-and-configure-TSLIB)
-* [Clone, build and install RayLib](https://github.com/AudioMorphology/Europi/wiki/Clone-and-build-RayLib)
+* [Clone, build and install tslib](Install-and-configure-TSLIB)
+* [Clone, build and install RayLib](Clone-and-build-RayLib)
 
