@@ -33,6 +33,24 @@ add the following 2 lines at the end of the file:
 spi-bcm2835
 fbtft_device
 
+sudo nano /boot/config.txt
+
+Make sure the following lines are un-commented:
+dtparam=i2c_arm=on
+dtparam=spi=on
+
+Add the following lines beneath the line that says #framebuffer_height=720
+
+framebuffer_width=1280
+framebuffer_height=960
+hdmi_group=2
+hdmi_mode=32
+hdmi_cvt 1280 960 60 1 0 0 0
+
+Add the following lines to the bottom of the file:
+avoid_warnings=1
+dtoverlay=ads7846,penirq=17,speed=1600000,xohms=100
+
 * [Clone, build and install tslib](https://github.com/AudioMorphology/Europi/wiki/Install-and-configure-TSLIB)
 * [Clone, build and install RayLib](https://github.com/AudioMorphology/Europi/wiki/Clone-and-build-RayLib)
 
