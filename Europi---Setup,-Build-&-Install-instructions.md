@@ -22,7 +22,7 @@ Make sure the Pi is connected to the Internet, then run:
 
 Install some programs we'll need later:
 
-* Sudo apt-get install i2c-tools libopenal1 libopenal-dev automake libtool 
+* Sudo apt-get install i2c-tools libopenal1 libopenal-dev automake libtool cmake
 
 Install the PIGPIO Library:
 
@@ -59,6 +59,29 @@ Add the following lines to the bottom of the file:
 avoid_warnings=1
 dtoverlay=ads7846,penirq=17,speed=1600000,xohms=100
 
+Load the touchscreen drivers at boot time
+
+    sudo nano /etc/modprobe.d/fbtft.conf
+
+In this file, add the following line:
+
+    options fbtft_device custom name=fb_ili9340 buswidth=8 speed=16000000 bgr=1 gpios=reset:27,dc:22 rotate=270
+
+If you now reboot the Pi, the TFT drivers should load:
+
+    sudo reboot
+
+Test that the TFT drivers are working by moving the console to the TFT Screen:
+
+    con2fbmap 1 1
+
+And back again:
+
+    con2fbmap 1 0
+
+
+
+* [Clone, build and install raspi2fb]
 * [Clone, build and install tslib](Install-and-configure-TSLIB)
 * [Clone, build and install RayLib](Clone-and-build-RayLib)
 
