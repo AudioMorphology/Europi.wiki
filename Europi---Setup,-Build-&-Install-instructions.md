@@ -81,7 +81,7 @@ And back again:
 
 
 
-* [Clone, build and install raspi2fb]
+* [Clone, build and install raspi2fb](Clone-and-Build-raspi2fb)
 * [Clone, build and install tslib](Install-and-configure-TSLIB)
 * [Clone, build and install RayLib](Clone-and-build-RayLib)
 
