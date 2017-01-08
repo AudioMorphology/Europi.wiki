@@ -24,7 +24,15 @@ Install some programs we'll need later:
 
 * Sudo apt-get install i2c-tools libopenal1 libopenal-dev automake libtool 
 
-Load the Frame Buffer TFT friver:
+Install the PIGPIO Library:
+
+    wget abyz.co.uk/rpi/pigpio/pigpio.zip
+    unzip pigpio.zip
+    cd PIGPIO
+    make -j4
+    sudo make install
+
+Load the Frame Buffer TFT driver:
 
 sudo nano /etc/modules-load.d/modules.conf
 
