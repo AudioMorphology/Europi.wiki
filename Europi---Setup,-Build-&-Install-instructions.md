@@ -22,7 +22,7 @@ Make sure the Pi is connected to the Internet, then run:
 
 Install some programs we'll need later:
 
-* Sudo apt-get install i2c-tools libopenal1 libopenal-dev automake libtool cmake
+* Sudo apt-get install i2c-tools libopenal1 libopenal-dev automake libtool cmake libbsd-dev
 
 Install the PIGPIO Library:
 
