@@ -12,6 +12,10 @@ To build **tslib** on a Raspberry Pi, you will need automake and libtool:
 
     sudo apt-get install automake libtool
 
+I also found that cloning and building tslib didn't create the default configuration file /etc/ts.conf so it is easier to simply install it:
+
+    sudo apt-get install ts-lib
+
 ## Clone the tslib repository
 
 Navigate to the root directory beneath which you want to install the tslib source
@@ -42,13 +46,24 @@ Edit this file and make sure the following settings are present (and uncommented
     module dejitter delta=100
     module linear
 
+You can play with the variance and dejitter settings. On the 2.4" touchscreens used by Europi, I found the following values worked better than the defaults:
+
+    module variance delta=100
+    module dejitter delta=500
+
+Also inspect the contents of the following directory, and make sure that there are .la and .so files that match the filter names above:
+
+    ls /usr/local/lib/ts
+
 ## Calibrating the touchscreen
 
 tslib calibration data is held in the following file:
 
     /etc/pointercal
 
-This file doesn't need to be edited manually. Instead, calibration data is captured and stored using a separate program called **ts_calibrate** which guides the user through tapping on 5 separate positions on the touchscreen.
+This file doesn't need to be edited manually. Instead, calibration data is captured and stored using a separate program called **ts_calibrate** which guides the user through tapping on 5 separate positions on the touchscreen. However I did find that ts_calibrate would fail with an fopen error if it couldn't find that file at all, so I simply created an empty file:
+
+    sudo touch /etc/pointercal
 
 The **ts_calibrate** procedure can be run as often as you like, and it is particularly important to do so if the on-screen cursor doesn't seem to align accurately with the point you touched.
 
@@ -74,11 +89,7 @@ The arguments at the end are as follows:
 -n  Name (we're calling it 'europi')
 -d  Run as a daemon
 
-If all is well, ts_uinput should report that it has created a new event stream called 
-
-    event4
-
-And this should be visible if you enter the following:
+If all is well, ts_uinput should report that it has created a new virtual input device input4, which should be listed as event4 and mouse2 if you enter the following:
 
     ls /dev/input
 
