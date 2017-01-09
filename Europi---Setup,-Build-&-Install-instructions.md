@@ -17,12 +17,12 @@ Starting with a new, clean install of Raspbian, perform all the usual steps to g
 
 Make sure the Pi is connected to the Internet, then run:
 
-* sudo apt-get update
-* sudo apt-get upgrade (this can take some time)
+    sudo apt-get update
+    sudo apt-get upgrade (this can take some time)
 
 Install some programs we'll need later:
 
-* Sudo apt-get install i2c-tools libopenal1 libopenal-dev automake libtool cmake libbsd-dev
+    Sudo apt-get install i2c-tools libopenal1 libopenal-dev automake libtool cmake libbsd-dev
 
 Install the PIGPIO Library:
 
@@ -34,30 +34,34 @@ Install the PIGPIO Library:
 
 Load the Frame Buffer TFT driver:
 
-sudo nano /etc/modules-load.d/modules.conf
+    sudo nano /etc/modules-load.d/modules.conf
 
 add the following 2 lines at the end of the file:
 
-spi-bcm2835
-fbtft_device
+    spi-bcm2835
+    fbtft_device
 
-sudo nano /boot/config.txt
+Edit the config.txt file to change the default HDMI output to match the aspect ratio of the TFT, and to make sure the SPI and I2C busses are enabled.
+
+    sudo nano /boot/config.txt
 
 Make sure the following lines are un-commented:
-dtparam=i2c_arm=on
-dtparam=spi=on
+    
+    dtparam=i2c_arm=on
+    dtparam=spi=on
 
 Add the following lines beneath the line that says #framebuffer_height=720
 
-framebuffer_width=1280
-framebuffer_height=960
-hdmi_group=2
-hdmi_mode=32
-hdmi_cvt 1280 960 60 1 0 0 0
+    framebuffer_width=1280
+    framebuffer_height=960
+    hdmi_group=2
+    hdmi_mode=32
+    hdmi_cvt 1280 960 60 1 0 0 0
 
-Add the following lines to the bottom of the file:
-avoid_warnings=1
-dtoverlay=ads7846,penirq=17,speed=1600000,xohms=100
+Add the following lines to the bottom of the file - the first prevents the Pi displaying the 'lightning flash' power warning in the top right of the screen, the second adds the touchscreen overlay
+
+    avoid_warnings=1
+    dtoverlay=ads7846,penirq=17,speed=1600000,xohms=100
 
 Load the touchscreen drivers at boot time
 
@@ -78,7 +82,6 @@ Test that the TFT drivers are working by moving the console to the TFT Screen:
 And back again:
 
     con2fbmap 1 0
-
 
 
 * [Clone, build and install raspi2fb](Clone-and-Build-raspi2fb)
