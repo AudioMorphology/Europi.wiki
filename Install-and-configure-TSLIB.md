@@ -93,6 +93,9 @@ If all is well, ts_uinput should report that it has created a new virtual input 
 
     ls /dev/input
 
+Finally, to launch ts_uinput as a daemon at boot time edit /etc/rc.local and add the following line just above the section that prints the IP address:
+
+    TSLIB_FBDEVICE=/dev/fb1 TSLIB_TSDEVICE=/dev/input/event3 TSLIB_CALIBFILE=/etc/pointercal TSLIB_CONFFILE=/etc/ts.conf TSLIB_PLUGINDIR=/usr/local/lib/ts ts_uinput -v -n europi -d
 
 
 
