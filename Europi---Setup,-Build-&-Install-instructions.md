@@ -58,10 +58,11 @@ Add the following lines beneath the line that says #framebuffer_height=720
     hdmi_mode=32
     hdmi_cvt 1280 960 60 1 0 0 0
 
-Add the following lines to the bottom of the file - the first prevents the Pi displaying the 'lightning flash' power warning in the top right of the screen, the second adds the touchscreen overlay
+Add the following lines to the bottom of the file - the first prevents the Pi displaying the 'lightning flash' power warning in the top right of the screen, the second adds the touchscreen overlay and the final line increases the i2c bus speed from the default of 100KHz to 400KHz
 
     avoid_warnings=1
     dtoverlay=ads7846,penirq=17,speed=1600000,xohms=100
+    dtparam=i2c1_baudrate=400000
 
 Load the touchscreen drivers at boot time
 
