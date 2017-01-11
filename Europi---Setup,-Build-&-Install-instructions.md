@@ -62,7 +62,7 @@ Add the following lines to the bottom of the file - the first prevents the Pi di
 
     avoid_warnings=1
     dtoverlay=ads7846,penirq=17,speed=1600000,xohms=100
-    dtparam=i2c1_baudrate=400000
+    dtparam=i2c_baudrate=400000
 
 Load the touchscreen drivers at boot time
 
