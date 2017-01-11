@@ -4,3 +4,4 @@
 
 [Install and configure TSLIB](Install-and-configure-TSLIB)
 
+[Clone and build Raspi2fb](Clone-and-Build-raspi2fb)
