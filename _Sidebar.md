@@ -8,3 +8,6 @@
 
 [Clone and build RayLib](Clone-and-build-RayLib)
 
+## Assorted other tips
+
+[Prevent X taking the touchscreen input](Prevent-X-windows-taking-the-Touchscreen-input)
