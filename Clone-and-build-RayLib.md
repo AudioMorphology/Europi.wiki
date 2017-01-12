@@ -1,4 +1,4 @@
-RayLib is a graphics library developed by [RaySan5](https://github.com/raysan5/raylib) initially to support his work teaching videoogame development.
+RayLib is a graphics library developed by [RaySan5](https://github.com/raysan5/raylib) initially to support his work teaching videogame development.
 
 However, due to its speed and simplicity, it is ideally suited to an application such as this, so the Europi GUI makes extensive use of the 2D Graphics, Touchscreen, Gesture & Text capabilities of RayLib.
 
