@@ -11,3 +11,4 @@
 ## Assorted other tips
 
 [Prevent X taking the touchscreen input](Prevent-X-windows-taking-the-Touchscreen-input)
+[Change the default Raspbian splash screen](Change-Raspbian-default-splash-screen)
