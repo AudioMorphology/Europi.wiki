@@ -4,6 +4,8 @@ The main types are linear and exponential, and initially both forward and revers
 
 [[https://github.com/AudioMorphology/Europi/blob/master/resources/images/slew_profiles.png|alt=Slew Profiles]]
 
-![Slew Profiles](Europi/resources/images/slew_profiles.png)
+An exponential curve represents the voltage over time for both charging and discharging a capacitor via a resistor, so are a close approximation to an analogue slew limiter, the curve is given by the following general equation:
 
-An exponential curve represents the voltage over time for both charging and discharging a capacitor via a resistor, so are a close approximation to an analogue slew limiter.
+
+
+
