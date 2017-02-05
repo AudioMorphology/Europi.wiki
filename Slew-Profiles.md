@@ -8,5 +8,11 @@ An exponential curve represents the voltage over time for both charging and disc
 
 [[https://github.com/AudioMorphology/Europi/blob/master/resources/images/exponential_equation.png|alt=Exponential Equation]]
 
+Where: 
+*Vc is the voltage across the capacitor
+*Vs is the supply voltage
+*t is elapsed time
+*RC is the time constant of the Resistor-Capacitor charging circuit
+*e is the number whose natural log is = 1 (approx 2.71828)
 
 
