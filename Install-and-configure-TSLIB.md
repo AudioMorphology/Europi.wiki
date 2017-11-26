@@ -96,5 +96,7 @@ Finally, to launch ts_uinput as a daemon at boot time edit /etc/rc.local and add
 
     TSLIB_FBDEVICE=/dev/fb1 TSLIB_TSDEVICE=/dev/input/event3 TSLIB_CALIBFILE=/etc/pointercal TSLIB_CONFFILE=/etc/ts.conf TSLIB_PLUGINDIR=/usr/local/lib/ts ts_uinput -v -n europi -d
 
+Next:
 
+* [Clone and build Clone-and-Build-Europi
 
