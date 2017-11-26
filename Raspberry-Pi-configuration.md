@@ -30,6 +30,10 @@ Install some programs we'll need later:
 
     Sudo apt-get install i2c-tools libopenal1 libopenal-dev automake libtool cmake libbsd-dev
 
+Install the Kernel Headers (not included in the Lite version of the OS and, seemingly missing from the full Stretch version too)
+
+    Sudo apt-get install libraspberrypi-dev raspberrypi-kernel-headers
+
 Install the PIGPIO Library:
 
     wget abyz.co.uk/rpi/pigpio/pigpio.zip
