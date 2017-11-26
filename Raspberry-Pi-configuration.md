@@ -41,6 +41,8 @@ add the following 2 lines at the end of the file:
     spi-bcm2835
     fbtft_device
 
+Save and Exit: CTRL+X
+
 Edit the config.txt file to change the default HDMI output to match the aspect ratio of the TFT, and to make sure the SPI and I2C busses are enabled.
 
     sudo nano /boot/config.txt
@@ -64,6 +66,8 @@ Add the following lines to the bottom of the file - the first prevents the Pi di
     dtoverlay=ads7846,penirq=17,speed=1600000,xohms=100
     dtparam=i2c_baudrate=400000
 
+Save and Exit: CTRL+X
+
 Load the touchscreen drivers at boot time
 
     sudo nano /etc/modprobe.d/fbtft.conf
@@ -71,6 +75,8 @@ Load the touchscreen drivers at boot time
 In this file, add the following line:
 
     options fbtft_device custom name=fb_ili9340 buswidth=8 speed=16000000 bgr=1 gpios=reset:27,dc:22 rotate=270
+
+Save and Exit: CTRL+X
 
 If you now reboot the Pi, the TFT drivers should load:
 
