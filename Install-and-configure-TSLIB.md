@@ -39,17 +39,16 @@ Modules are loaded and configured using the the file ts.conf found in
 
     /etc/ts.conf
 
-Edit this file and make sure the following settings are present (and uncommented):
+This isn't created by default, so create it:
+
+    sudo nano /etc/ts.conf
+
+and paste in the following lines, which set the default configuration that I have found works reasonably well with the touch screens used by Europi:
 
     module_raw input
-    module variance delta=30
-    module dejitter delta=100
-    module linear
-
-You can play with the variance and dejitter settings. On the 2.4" touchscreens used by Europi, I found the following values worked better than the defaults:
-
     module variance delta=100
     module dejitter delta=500
+    module linear
 
 Also inspect the contents of the following directory, and make sure that there are .la and .so files that match the filter names above:
 
