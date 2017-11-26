@@ -8,7 +8,7 @@ The solution is to use **ts_uinput** this uses tslib to create a raw input devic
 
 ## Prerequisites
 
-To build **tslib** on a Raspberry Pi, you will need automake and libtool:
+To build **tslib** on a Raspberry Pi, you will need automake and libtool. If you are following these steps in order, then these will already have been installed in the initial Raspberry Pi configuration step.
 
     sudo apt-get install automake libtool
 
