@@ -100,8 +100,7 @@ And back again:
 
     con2fbmap 1 0
 
+Next:
 
-* [Clone, build and install raspi2fb](Clone-and-Build-raspi2fb)
 * [Clone, build and install tslib](Install-and-configure-TSLIB)
-* [Clone, build and install RayLib](Clone-and-build-RayLib)
 
