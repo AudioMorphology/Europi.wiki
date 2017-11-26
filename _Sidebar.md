@@ -8,6 +8,8 @@
 
 [Clone and build RayLib](Clone-and-build-RayLib)
 
+[Clone and build Europi](
+
 ## Europi technical Documentation
 
 [Slew Profiles](Slew-Profiles)
