@@ -102,5 +102,5 @@ And back again:
 
 Next:
 
-* [Clone, build and install tslib](Install-and-configure-TSLIB)
+* [Install and Configure tslib](Install-and-configure-TSLIB)
 
