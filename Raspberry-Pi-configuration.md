@@ -20,6 +20,12 @@ Make sure the Pi is connected to the Internet, then run:
     sudo apt-get update
     sudo apt-get upgrade (this can take some time)
 
+make sure the Pi is on the latest firmware:
+
+    sudo rpi-update
+
+Note: It will need to be re-booted after the firmware update
+
 Install some programs we'll need later:
 
     Sudo apt-get install i2c-tools libopenal1 libopenal-dev automake libtool cmake libbsd-dev
