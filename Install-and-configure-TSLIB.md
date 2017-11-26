@@ -98,5 +98,5 @@ Finally, to launch ts_uinput as a daemon at boot time edit /etc/rc.local and add
 
 Next:
 
-* [Clone and build Clone-and-Build-Europi
+* [Clone and build Raspi2fb](Clone-and-Build-raspi2fb)
 
