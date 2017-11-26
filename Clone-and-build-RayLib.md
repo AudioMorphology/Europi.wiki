@@ -11,3 +11,7 @@ Running the following instructions from a Raspberry Pi console will download and
 It will print out a lot of warnings (mainly about unused variables) but, if it builds correctly towards the end of the listing it should say:
 
 libraylib.a generated (static library)!
+
+Next:
+
+* [Clone and build Europi](Clone-and-Build-Europi)
