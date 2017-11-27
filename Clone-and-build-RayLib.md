@@ -4,13 +4,16 @@ However, due to its speed and simplicity, it is ideally suited to an application
 
 Running the following instructions from a Raspberry Pi console will download and build the RayLib libraries. Note that we are cloning the 'develop' branch rather than the current master. The develop branch is usually kept up to date with the latest changes, whereas the master branch can lag some way behind and include bugs that have already been fixed in develop.
 
-Some prerequisites I needed to install in order to get it to build
+Raylib needs the X11 drivers, so xorg-dev will include everything. 
 
-    sudo apt-get install libx11-dev
+    sudo apt-get install xorg-dev
 
-Then, the build itself:
+Then, clone the develop branch:
 
     sudo git clone -b develop https://github.com/raysan5/raylib.git
+
+Finally, build the raylib library itself:
+
     cd raylib/src
     sudo make PLATFORM=PLATFORM_RPI
 
