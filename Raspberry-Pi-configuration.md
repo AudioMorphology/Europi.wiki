@@ -100,6 +100,20 @@ And back again:
 
     con2fbmap 1 0
 
+# Install Codelite
+
+I'm using the Codelite Source code editor - there are plenty of other editors around, but I quite like this one.
+
+    sudo apt-get install dirmngr
+    sudo apt-key adv --fetch-keys http://repos.codelite.org/CodeLite.asc
+    sudo nano /etc/apt/sources.list
+
+append the following line:
+
+    deb https://repos.codelite.org/debian/ stretch devel
+    sudo apt-get update
+    sudo apt-get install codelite
+
 Next:
 
 * [Install and Configure tslib](Install-and-configure-TSLIB)
