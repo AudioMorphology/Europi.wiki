@@ -17,3 +17,7 @@ KiCad needs 3D Models to be in VRML 2.0 format (.WRL) and, whilst 3DContentCentr
 4) Click on Edit -> Select All to select the whole model
 
 5) Click on File -> Export and select VRML V2.0 as the Export file type
+
+This seems to preserve colours and surface textures, though means that you have to spend a while re-sizing and rotating them in KiCad to get them to fit the footprint.
+
+I usually find I have to scale the X,Y & Z dimensions by 0.3937 which is the ratio of 1/10ths of an Inch to mm, then rotate them around one axis. Anyway, the process is worth it, as the results are pretty good.
