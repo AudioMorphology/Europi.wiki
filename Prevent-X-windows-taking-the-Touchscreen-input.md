@@ -6,7 +6,7 @@ To prevent this, edit the following file:
 
     /usr/share/X11/xorg.conf.d/10-evdev.conf
 
-**_Note that in Raspbian Stretch this file doesn't seem _**
+_Note that in Raspbian Stretch this file doesn't seem to exist, so have a poke about beneath /usr/share/X11/ and see whether you can find anything similar_
 
 Find the section that includes the identifier "evdev touchscreen catchall" and add the following (including quotes) at the bottom of that section:
 
