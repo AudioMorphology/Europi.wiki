@@ -6,6 +6,6 @@ To prevent this, edit the following file:
 
     /usr/share/X11/xorg.conf.d/10-evdev.conf
 
-Find the section ontaining the identifier "evdev touchscreen catchall" and add the following (including quotes) at the bottom of that section:
+Find the section that includes the identifier "evdev touchscreen catchall" and add the following (including quotes) at the bottom of that section:
 
     Option "Ignore" "on"
