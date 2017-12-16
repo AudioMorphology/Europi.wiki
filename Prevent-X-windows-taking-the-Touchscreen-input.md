@@ -27,3 +27,11 @@ _**Note:** that Raspbian Stretch uses the libinput drivers, so you will need to 
 and edit it so that the touchscreen section looks like this:
 
     Section "InputClass"
+        Identifier "libinput touchscreen catchall"
+        MatchIsTouchscreen "on"
+        MatchDevicePath "/dev/input/event*"
+        Driver "libinput"
+        Option "Ignore" "on"
+    End Section
+
+
