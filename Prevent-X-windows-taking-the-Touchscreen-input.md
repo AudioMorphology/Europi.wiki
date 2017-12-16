@@ -6,8 +6,6 @@ To prevent this, edit the following file:
 
     /usr/share/X11/xorg.conf.d/10-evdev.conf
 
-_**Note:** that in Raspbian Stretch this file doesn't seem to exist, so have a poke about beneath /usr/share/X11/ and see whether you can find anything similar_
-
 Find the section that includes the identifier "evdev touchscreen catchall" and add the following (including quotes) at the bottom of that section:
 
     Option "Ignore" "on"
@@ -21,3 +19,11 @@ It will probably then look a bit like this:
         Driver "evdev"
         Option "Ignore" "on"
     End Section
+
+_**Note:** that Raspbian Stretch uses the libinput drivers, so you will need to edit the file with a name similar to the following:_
+
+    /user/share/X11/xorg.conf.d/40-libinput.conf
+
+and edit it so that the touchscreen section looks like this:
+
+    Section "InputClass"
