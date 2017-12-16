@@ -20,3 +20,4 @@ It will probably then look a bit like this:
         MatchDevicePath "/dev/input/event&"
         Driver "evdev"
         Option "Ignore" "on"
+    End Section
