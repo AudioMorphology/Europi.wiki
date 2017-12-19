@@ -14,10 +14,12 @@
 
 [Slew Profiles](Slew-Profiles)
 
-## Assorted other tips
+## Assorted other tips & Notes
 
 [Prevent X taking the touchscreen input](Prevent-X-windows-taking-the-Touchscreen-input)
 
 [Change the default Raspbian splash screen](Change-Raspbian-default-splash-screen)
 
 [KiCad Notes](KiCad-Notes)
+
+[fbcp-ili9341 Framebuffer cloning display driver](Alternative-Framebuffer-Clone)
