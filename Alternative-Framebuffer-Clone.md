@@ -1,0 +1,15 @@
+I came across a post by a GitHub user called **Juj** on the Raspberry Pi forum about an alternative to using the Notro driver, and the FBCopy service.
+
+So, this is just a placeholder so that I don't forget where the GitHub repository is. When I get a moment, I'll give this a test and see how it compares to the existing method I am using.
+
+From reading the documentation, it might reduce the current lag between the HDMI and TFT displays, though possibly at the expense of higher CPU utilization which may, in turn, impact the performance of the Sequencer engine.
+
+It also may reduce backward-compatibility with earlier versions of the Raspberry Pi.
+
+Github repository is here:
+
+    https://github.com/juj/fbcp-ili9341 
+
+Website:
+
+    http://http://clb.demon.fi
