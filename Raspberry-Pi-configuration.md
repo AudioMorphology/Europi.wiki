@@ -36,11 +36,11 @@ Install the Kernel Headers (not included in the Lite version of the OS and, seem
 
 Install the PIGPIO Library:
 
-    wget abyz.co.uk/rpi/pigpio/pigpio.zip
-    unzip pigpio.zip
-    cd PIGPIO
-    make -j4
-    sudo make install
+    wget https://github.com/joan2937/pigpio/archive/master.zip
+    unzip master.zip
+    cd pigpio-master
+    make
+    sudo make install    
 
 Load the Frame Buffer TFT driver:
 
