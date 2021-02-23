@@ -1,6 +1,6 @@
 When developing Europi, I like to do so within the X graphical environment.
 
-One of the problems is that once I have installed the touchscreen drivers, and am using raspi2fb to mirror /dev/fb0 to /dev/fb and touch input also gets sucked in and interpreted by X windows.
+One of the problems is that once I have installed the touchscreen drivers, and am using raspi2fb to mirror /dev/fb0 to /dev/fb1 and touch input also gets sucked in and interpreted by X windows.
 
 To prevent this, edit the following file:
 
