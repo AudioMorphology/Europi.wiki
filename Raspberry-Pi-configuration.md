@@ -42,7 +42,8 @@ Install the PIGPIO Library:
     make
     sudo make install    
 
-### Note: Linux kernel version 5.4 onwards fbtft_device is no longer supported 
+### Note: Linux kernel version 5.4 onwards no longer supports / includes the fbtft_device
+### instead, TFT screens are supported through the addition of Device Tree Overlays 
 
 Load the Frame Buffer TFT driver:
 
