@@ -50,6 +50,8 @@ Instead, TFT screens are supported through the use of Device Tree Overlays. See:
 
 I intend to document the DTOverlay creation process [here](Device-Tree-Overlays)
 
+## For Raspberry Pi versions 1,2,3 & Pi Zero running Debian 9 or earlier (Raspbian Stretch): 
+
 Load the Frame Buffer TFT driver:
 
     sudo nano /etc/modules-load.d/modules.conf
@@ -86,7 +88,7 @@ Add the following lines to the bottom of the file - the first prevents the Pi di
 
 Save and Exit: CTRL+X
 
-Load the touchscreen drivers at boot time
+Load the TFT drivers at boot time
 
     sudo nano /etc/modprobe.d/fbtft.conf
 
