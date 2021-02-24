@@ -42,8 +42,13 @@ Install the PIGPIO Library:
     make
     sudo make install    
 
-### Note: Linux kernel version 5.4 onwards no longer supports / includes the fbtft_device
-### instead, TFT screens are supported through the addition of Device Tree Overlays 
+### Note: Raspberry Pi 4 running Debian 10 (Buster)
+
+Linux kernel version 5.4 onwards no longer supports / includes the fbtft_device, which means that the approach detailed below for adding and configuring the TFT Driver will have no effect, and the second framebuffer (fb1) will not be created.
+
+Instead, TFT screens are supported through the use of Device Tree Overlays. See: [Device Trees, Overlays and Parameters](https://github.com/raspberrypi/documentation/blob/master/configuration/device-tree.md)
+
+I intend to document the DTOverlay creation process [here](Device-Tree-Overlays)
 
 Load the Frame Buffer TFT driver:
 
