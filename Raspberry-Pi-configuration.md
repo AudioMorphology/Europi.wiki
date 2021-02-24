@@ -42,6 +42,8 @@ Install the PIGPIO Library:
     make
     sudo make install    
 
+## Note: Linux kernel version 5.4 onwards fbtft_device is no longer supported 
+
 Load the Frame Buffer TFT driver:
 
     sudo nano /etc/modules-load.d/modules.conf
