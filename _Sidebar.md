@@ -23,3 +23,5 @@
 [KiCad Notes](KiCad-Notes)
 
 [fbcp-ili9341 Framebuffer cloning display driver](Alternative-Framebuffer-Clone)
+
+[Device Tree Overlays](Device-Tree-Overlays)
