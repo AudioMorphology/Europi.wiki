@@ -8,3 +8,9 @@ Check you have the overlay available:
 
 ### Physical wiring
 
+
+
+Next:
+
+* [Install and Configure tslib](Install-and-configure-TSLIB)
+
