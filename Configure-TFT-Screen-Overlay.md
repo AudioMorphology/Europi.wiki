@@ -8,6 +8,10 @@ Check you have the overlay available:
 
     ls /boot/overlays/rpi-display.dtbo
 
+By decompiling this, you can see the actual pin assignments
+
+    dtc -Idtb -Odts /boot/overlays/rpi-display.dtbo | less
+
 ### Physical wiring
 
 
