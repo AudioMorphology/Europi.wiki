@@ -18,6 +18,8 @@
 
 ## Assorted other tips & Notes
 
+[Legacy: install & configure fbtft_driver](Configure-TFT-Screen-(Older-versions-of-Rasbian))
+
 [Prevent X taking the touchscreen input](Prevent-X-windows-taking-the-Touchscreen-input)
 
 [Change the default Raspbian splash screen](Change-Raspbian-default-splash-screen)
