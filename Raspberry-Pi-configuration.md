@@ -58,7 +58,5 @@ https://learn.adafruit.com/visual-studio-code-for-the-raspberry-pi/vscode-instal
 
 Next:
 
-* [Istall and Configure the TFT Screen Overlay]
-
-* [Install and Configure tslib](Install-and-configure-TSLIB)
+* [Install and Configure the TFT Screen Overlay](Configure-TFT-Screen-Overlay)
 
