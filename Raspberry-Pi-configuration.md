@@ -48,13 +48,6 @@ Versions of Debian/Raspbian built upon Linux kernel version 5.4 onwards no longe
 
 For instruction on installing the Legacy fbtft_driver see [these instructions](Configure-TFT-Screen-(Older-versions-of-Rasbian))
 
-# Install an IDE
-
-I use Visual Studio Code (VSCode) - there are plenty of other editors around, but I quite like this one.
-
-Full instructions in this Adafruit tutorial:
-
-https://learn.adafruit.com/visual-studio-code-for-the-raspberry-pi/vscode-installation 
 
 Next:
 
