@@ -44,10 +44,11 @@ Install the PIGPIO Library:
 
 ### Install the TFT screen drive
 
+In the early versions of Raspbian, small TFT Screens were supported via separate device drivers. Originally this involved re-building the kernel but, since around 2015, these separate drivers are in the Linux Kernel staging tree.
+
 Versions of Debian/Raspbian built upon Linux kernel version 5.4 onwards no longer supports / includes the fbtft_device driver. Instead, TFT screens are supported through the use of Device Tree Overlays. 
 
-For instruction on installing the Legacy fbtft_driver see [these instructions](Configure-TFT-Screen-(Older-versions-of-Rasbian))
-
+For instruction on installing the Legacy fbtft_driver see [here](Configure-TFT-Screen-(Older-versions-of-Rasbian))
 
 Next:
 
