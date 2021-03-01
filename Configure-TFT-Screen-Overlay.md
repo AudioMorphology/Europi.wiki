@@ -4,6 +4,10 @@ Europi is designed to use cheap readily-available 2.4" SPI TFT Screens that util
 
 These screens, which tend to have the designation TJCTM24024-SPI, have a 14-Pin Single in-line connector on one side of the board, and are able to be driven using the default rpi-display overlay.
 
+The screens can run from any voltage between 3v3 and 5v - there is an on-board voltage regulator that generates the 3v3 the ili8341 needs. If you are running them from a 3v3 source, then a solder jumper (J1) can be added to bypass the regulator.
+
+The LED Backlight can either be wired directly to 3v3 for maximum brightness. If running from a GPIO Output it is best to buffer it through a couple of transistors to prevent overloading the GPIOs current-driving capability.
+
 Check you have the overlay available:
 
     ls /boot/overlays/rpi-display.dtbo
