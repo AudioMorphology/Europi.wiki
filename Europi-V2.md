@@ -14,7 +14,7 @@ At present, PIN 11 (GPIO_17) is used for the TFT Backlight, though rather than t
 
 * IRQ from minions
 Particularly from the MIDI Minion, the lack of an in-bound IRQ was a serious omission, meaning that we had to poll for in-bound MIDI Data
-This probably also means I should move to an 8-Pi ribbon to connect the Minions, and use GPIO4 on Pin7 for the IRQ. In order to maintain pin-compatibility with the lower pins on the Pi, this would also bring UART TXD out on PIN 8 by changing the UART Clock to 2441406 we can run the TX UART at MIDI Speeds, for a possible MIDI Out?!
+This probably also means I should move to an 8-Pi ribbon to connect the Minions, and use GPIO4 on Pin7 for the IRQ. In order to maintain pin-compatibility with the lower pins on the Pi, this would also bring UART TXD out on PIN 8 by changing the UART Clock to 2441406 we can run the TX UART at MIDI Speeds, for a possible MIDI Out, though there's little point in doing this as the MIDI Minion has its own UART.
 
 For some reason I'd opted to use GPIOs 4,14 & 15 for the rotary encoder, so I'll need to re-locate GPIOs 4 & 14 so the rotary encoder uses pins 12,14,16 & 18 which are all general purpose GPIO Pins.
 
