@@ -12,4 +12,18 @@
 * IRQ from minions
 > Particularly from the MIDI Minion, the lack of an in-bound IRQ was a serious omission, meaning that we had to poll for in-bound MIDI Data
 > This probably also means I should move to an 8-Pi ribbon to connect the Minions, and use GPIO4 on Pin7 for the IRQ. In order to maintain pin-compatibility with the lower pins on the Pi, this would also bring UART TXD out on PIN 8 by changing the UART Clock to 2441406 we can run the TX UART at MIDI Speeds, for a possible MIDI Out?!
+
+For some reason I'd opted to use GPIOs 4,14 & 15 for the rotary encoder, so I'll need to re-locate GPIOs 4 & 14 so the rotary encoder uses pins 12,14,16 & 18 which are all general purpose GPIO Pins.
+
+This leaves the following unused pins, which could be put to better use:
+
+* PIN 10 (GPIO_15) this is UART RXD, but can also be used as a general purpose I/O pin
+* PIN 22 (GPIO_25)
+* PIN 27 (Reserved)
+* PIN 28 (Reserved)
+* PIN 40 (GPIO_21)
+ 
+
+
+
  
