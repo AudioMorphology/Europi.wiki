@@ -1,23 +1,27 @@
 ### Wishlist of features for Europi Version 2
 
 * Normalise the Internal clock with the External clock input
-> This would remove the need for the Int/Ext switch on the front panel, and would also save the clock source switch (PIN 38 GPIO_20) input though might need the output to be buffered.
+This would remove the need for the Int/Ext switch on the front panel, and would also save the clock source switch (PIN 38 GPIO_20) input though might need the output to be buffered.
 
 * Physical re-design around the [2.4" SPI Touchscreen TFTs](http://www.lcdwiki.com/2.4inch_SPI_Module_ILI9341_SKU:MSP2402)
-> This means moving the front panel cutout & soft buttons to the left
+This means moving the front panel cutout & soft buttons to the left
 
 * Analogue Input
-> We've got no way to record analogue inputs, which seems a bit of an omission
+We've got no way to record analogue inputs, which seems a bit of an omission
+
+* Hardwire LED Backlight to +3v3
+At present, PIN 11 (GPIO_17) is used for the TFT Backlight, though rather than tie up a GPIO PIN for this, it can be hard-wired to +3v3. Using a GPIO Pin to control the backlight only really makes sense if it is buffered and PWMs in order to control brightness. The only issue is whether the driver will get upset if this GPIO is used for other purposes. (Experimentation required)
 
 * IRQ from minions
-> Particularly from the MIDI Minion, the lack of an in-bound IRQ was a serious omission, meaning that we had to poll for in-bound MIDI Data
-> This probably also means I should move to an 8-Pi ribbon to connect the Minions, and use GPIO4 on Pin7 for the IRQ. In order to maintain pin-compatibility with the lower pins on the Pi, this would also bring UART TXD out on PIN 8 by changing the UART Clock to 2441406 we can run the TX UART at MIDI Speeds, for a possible MIDI Out?!
+Particularly from the MIDI Minion, the lack of an in-bound IRQ was a serious omission, meaning that we had to poll for in-bound MIDI Data
+This probably also means I should move to an 8-Pi ribbon to connect the Minions, and use GPIO4 on Pin7 for the IRQ. In order to maintain pin-compatibility with the lower pins on the Pi, this would also bring UART TXD out on PIN 8 by changing the UART Clock to 2441406 we can run the TX UART at MIDI Speeds, for a possible MIDI Out?!
 
 For some reason I'd opted to use GPIOs 4,14 & 15 for the rotary encoder, so I'll need to re-locate GPIOs 4 & 14 so the rotary encoder uses pins 12,14,16 & 18 which are all general purpose GPIO Pins.
 
 This leaves the following unused pins, which could be put to better use:
 
 * PIN 10 (GPIO_15) this is UART RXD, but can also be used as a general purpose I/O pin
+* PIN 11 (GPIO_17) Possibly not used if TFT Backlight is hardwired to +3v3 BUT the TFT driver might not like this
 * PIN 22 (GPIO_25)
 * PIN 27 (Reserved)
 * PIN 28 (Reserved)
