@@ -1,7 +1,7 @@
 ### Wishlist of features for Europi Version 2
 
-* Normalise the Internal Clock with the external
-> This would remove the need for the Int/Ext switch on the front panel, though might need the output to be buffered.
+* Normalise the Internal clock with the External clock input
+> This would remove the need for the Int/Ext switch on the front panel, and would also save the clock source switch (PIN 38 GPIO_20) input though might need the output to be buffered.
 
 * Physical re-design around the [2.4" SPI Touchscreen TFTs](http://www.lcdwiki.com/2.4inch_SPI_Module_ILI9341_SKU:MSP2402)
 > This means moving the front panel cutout & soft buttons to the left
@@ -21,6 +21,7 @@ This leaves the following unused pins, which could be put to better use:
 * PIN 22 (GPIO_25)
 * PIN 27 (Reserved)
 * PIN 28 (Reserved)
+* PIN 38 (GPIO_20) This becomes available if the Int/Ext switch is removed
 * PIN 40 (GPIO_21)
  
 
