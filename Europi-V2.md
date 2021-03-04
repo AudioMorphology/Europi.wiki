@@ -28,7 +28,7 @@ This leaves the following unused pins, which could be put to better use:
 * PIN 38 (GPIO_20) This becomes available if the Int/Ext switch is removed
 * PIN 40 (GPIO_21)
  
-
-
+* Reset Input to Minions
+Providing a Reset input to each minion would increase flexibility, enabling that Minions 4 tracks to be reset to step 1
 
  
