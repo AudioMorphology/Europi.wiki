@@ -14,6 +14,8 @@
 
 ## Europi technical Documentation
 
+[I2C Address Utilisation](I2C Address Utilisation)
+
 [Slew Profiles](Slew-Profiles)
 
 ## Assorted other tips & Notes
