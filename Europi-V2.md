@@ -16,7 +16,7 @@ This means moving the front panel cutout & soft buttons to the left
 We've got no way to record analogue inputs, which seems a bit of an omission
 
 * Hardwire LED Backlight to +3v3
-At present, PIN 11 (GPIO_17) is used for the TFT Backlight, though rather than tie up a GPIO PIN for this, it can be hard-wired to +3v3. Using a GPIO Pin to control the backlight only really makes sense if it is buffered and PWMs in order to control brightness. The only issue is whether the driver will get upset if this GPIO is used for other purposes. (Experimentation required)
+At present, PIN 11 (GPIO_17) is used for the TFT Backlight, though rather than tie up a GPIO PIN for this, it can be hard-wired to +3v3. Using a GPIO Pin to control the backlight only really makes sense if it is buffered and PWM'd in order to control brightness. The only issue is whether the driver will get upset if this GPIO is used for other purposes. (Experimentation required)
 
 * IRQ from minions
 Particularly from the MIDI Minion, the lack of an in-bound IRQ was a serious omission, meaning that we had to poll for in-bound MIDI Data
