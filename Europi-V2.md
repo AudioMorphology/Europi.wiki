@@ -1,5 +1,9 @@
 ### Wishlist of features for Europi Version 2
 
+* Re-design each channel to have CV, Mod and Gate outputs, rather than just CV + Gate this seems more flexible, and is more in line with 'traditional' sequencer design. Should be able to fit this configuration onto the Europi front panel, though it will probably mean reducing actually reducing the gate count of the Minions.
+
+* Add Analogue inputs to the Minions? The I2C interconnect bus re-design brings Interrupt capability to the Minions, which makes analogue input more of a reality
+
 * Normalise the Internal clock with the External clock input
 This would remove the need for the Int/Ext switch on the front panel, and would also save the clock source switch (PIN 38 GPIO_20) input though might need the output to be buffered.
 
