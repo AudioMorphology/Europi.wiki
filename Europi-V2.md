@@ -1,5 +1,7 @@
 ### Wishlist of features for Europi Version 2
 
+* Move to predominantly surface mount for the majority of components to save space, but also for simplicity and DFM reasons
+
 * Re-design each channel to have CV, Mod and Gate outputs, rather than just CV + Gate this seems more flexible, and is more in line with 'traditional' sequencer design. Should be able to fit this configuration onto the Europi front panel, though it will probably mean reducing actually reducing the gate count of the Minions. This doubly makes sense when you consider that there are currently two unused analogue output channels on the DAC8574
 
 * Add Analogue inputs to the Minions? The I2C interconnect bus re-design brings Interrupt capability to the Minions, which makes analogue input more of a reality
