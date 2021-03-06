@@ -20,7 +20,7 @@ At present, PIN 11 (GPIO_17) is used for the TFT Backlight, though rather than t
 
 * IRQ from minions
 Particularly from the MIDI Minion, the lack of an in-bound IRQ was a serious omission, meaning that we had to poll for in-bound MIDI Data
-This probably also means I should move to an 8-Pi ribbon to connect the Minions, and use GPIO4 on Pin7 for the IRQ. In order to maintain pin-compatibility with the lower pins on the Pi, this would also bring UART TXD out on PIN 8 by changing the UART Clock to 2441406 we can run the TX UART at MIDI Speeds, for a possible MIDI Out, though there's little point in doing this as the MIDI Minion has its own UART.
+This probably also means I should move to an 8-Pin ribbon to connect the Minions, and use GPIO4 on Pin7 for the IRQ. In order to maintain pin-compatibility with the lower pins on the Pi, this would also bring UART TXD out on PIN 8 by changing the UART Clock to 2441406 we can run the TX UART at MIDI Speeds, for a possible MIDI Out, though there's little point in doing this as the MIDI Minion has its own UART.
 
 * Reset Input to Minions
 Providing a Reset input to each minion would increase flexibility, enabling that Minions 4 tracks to be reset to step 1
