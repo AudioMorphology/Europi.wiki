@@ -35,3 +35,5 @@
 [Device Tree Overlays](Device-Tree-Overlays)
 
 [Europi Version 2](Europi-V2)
+
+[Creating the front panel](Front-Panel-as-PCB)
