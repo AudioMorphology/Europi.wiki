@@ -28,3 +28,12 @@ I could then JUST create the following Fabrication Files:
 * europi_main_frontpanel-F_Mask.gbr
 
 These can then be zipped into a single file to be sent to the fabrication house.
+
+The settings at the fabrication house were
+* 1 Layer
+* Copper and Soldermask on top layer
+* No Silkscreen
+* 1.6mm Aluminium
+* Black Soldermask
+* No Silkscreen
+* Immersion Gold (ENIG) 1u thick
