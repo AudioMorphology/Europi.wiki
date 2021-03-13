@@ -1,6 +1,6 @@
 The Europi Front Panel is fabricated as a PCB with the following criteria:
 
-* It is 2mm thick substrate
+* It is 1.6mm thick Aluminium substrate (this is actually cheaper than 2mm FR4)
 * The text legend is ENIG plated Copper
 * Solder Mask is Black
 
