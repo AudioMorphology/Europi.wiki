@@ -25,7 +25,7 @@ I could then JUST create the following Fabrication Files:
 * europi_main_frontpanel-NPTH.drl
 * europi_main_frontpanel-Edge_Cuts.gbr
 * europi_main_frontpanel-F.Cu.gbr
-* europi_main_frontpanel-F_Mask.gbr
+* europi_main_frontpanel-F.Mask.gbr
 
 These can then be zipped into a single file to be sent to the fabrication house.
 
