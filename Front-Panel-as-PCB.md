@@ -15,8 +15,8 @@ Once I was happy with the appearance of the front panel, I did the following:
 * Deleted everything apart from the text/graphics
 * exported this Black-on-White image as a file called frontpanel_legend_F.Cu.bmp
 * using KiCad's Image Converter, convert these into .kicad_mod files twice, to create frontpanel_legend_F.Cu.kicad_mod and frontpanel_legend_F.Mask.kicad_mod  
-* open the frontpanel_legend_F.Cu.kicad_mod using Notepad++ and search and rep[lace every occurence of F.SilkS to F.Cu
-* open the frontpanel_legend_F.Mask.kicad_mod using Notepad++ and search and rep[lace every occurence of F.SilkS to F.Mask
+* open the frontpanel_legend_F.Cu.kicad_mod using Notepad++ and search and replace every occurrence of F.SilkS to F.Cu
+* open the frontpanel_legend_F.Mask.kicad_mod using Notepad++ and search and replace every occurrence of F.SilkS to F.Mask
 * import these two .kicad_mod files as new footprints
 * Add the footprints to the PCB taking care to align them with the original SilkScreen legend 
 
