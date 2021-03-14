@@ -12,11 +12,11 @@ Once I was happy with the appearance of the front panel, I did the following:
 
 * plotted JUST the F.SilkS layer as an SVG file.
 * imported this into GIMP using a very high resolution of 50px / mm. I then added a white background and cropped it to exactly the size of the front panel.
+* Deleted everything apart from the text/graphics
 * exported this Black-on-White image as a file called frontpanel_legend_F.Cu.bmp
-* inverted the colours, and exported the White on Black image as a file called front_panel_legend_S.Mask.bmp
-* using KiCad's Image Converter, convert these into .kicad_mod files  
+* using KiCad's Image Converter, convert these into .kicad_mod files twice, to create frontpanel_legend_F.Cu.kicad_mod and frontpanel_legend_F.Mask.kicad_mod  
 * open the frontpanel_legend_F.Cu.kicad_mod using Notepad++ and search and rep[lace every occurence of F.SilkS to F.Cu
-* open the frontpanel_legend_S.Mask.kicad_mod using Notepad++ and search and rep[lace every occurence of F.SilkS to S.Mask
+* open the frontpanel_legend_F.Mask.kicad_mod using Notepad++ and search and rep[lace every occurence of F.SilkS to F.Mask
 * import these two .kicad_mod files as new footprints
 * Add the footprints to the PCB taking care to align them with the original SilkScreen legend 
 
