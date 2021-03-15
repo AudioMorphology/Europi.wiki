@@ -37,5 +37,10 @@ This leaves the following unused pins, which could be put to better use:
 * PIN 38 (GPIO_20) This becomes available if the Int/Ext switch is removed
 * PIN 40 (GPIO_21)
 
+### Minion Version 2
+
+In order to match the move to CV+Mod+Gate outputs, the Minions need to be re-designed around a similar paradigm.
+
+There is enough space on the front panel top accommodate 4 channels each with CV+Mod+Gate. The Gate outputs with accompanyng LEDs won't need to be altered - they can still be driven by the 8-Channel MCP23008, but we will need 8 channels of Analogue output so the DAC8574 will need to be replaced with an 8-Channel equivalent (Eg. MAX5825), and 2 x 4-Channel OpAmps to scale & buffer the outputs.
 
  
