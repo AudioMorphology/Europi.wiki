@@ -43,4 +43,6 @@ In order to match the move to CV+Mod+Gate outputs, the Minions need to be re-des
 
 There is enough space on the front panel top accommodate 4 channels each with CV+Mod+Gate. The Gate outputs with accompanyng LEDs won't need to be altered - they can still be driven by the 8-Channel MCP23008, but we will need 8 channels of Analogue output so the DAC8574 will need to be replaced with an 8-Channel equivalent (Eg. MAX5825), and 2 x 4-Channel OpAmps to scale & buffer the outputs.
 
+**_However_** the MAX5825 only has 2 x Address lines, so the I2C bus can only support 4 of them, so 16 Channels. I need to decide whether this is a significant-enough restriction, or whether to stick with the DAC8574 - this is a 4-Channel device, BUT has a 3-Bit address. ie STILL just 16 channels!
+
  
