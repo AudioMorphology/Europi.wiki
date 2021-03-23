@@ -1,3 +1,10 @@
+### Snagging list
+
+* Holes for 14-Way screen connector could be slightly larger (can fab house do countersinks?)
+* could do with decals around tactile switches to make them more visible
+* Holes in front panel for screen mount won't take an M3 screw
+* holes for switch side of encoder too small for leads
+
 ### Wishlist of features for Europi Version 2
 
 * Move to predominantly surface mount for the majority of components to save space, but also for simplicity and DFM reasons. 0805 or 1206 are my personal preference - I don't like hand soldering 0603 or smaller, as I keep losing them. SOD-123 for Diodes. Also, and this might seem a slightly odd reason - the larger surface mount components actually give you space to route tracks **_between the pads_** (OK, with smaller components, you can route round them more easily, but I quite like routing the odd track between the pads).
