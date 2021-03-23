@@ -4,6 +4,7 @@
 * could do with decals around tactile switches to make them more visible
 * Holes in front panel for screen mount won't take an M3 screw
 * holes for switch side of encoder too small for leads
+* I had forgotten that the PCF8574 and PCF8574A actually have two different base addresses (0x20 and 0x38)
 
 ### Wishlist of features for Europi Version 2
 
