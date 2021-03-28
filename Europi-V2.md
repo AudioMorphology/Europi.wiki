@@ -1,5 +1,6 @@
 ### Snagging list
 
+* I got the 4th Element of the OPA4130 the wrong way round!!
 * Holes for 14-Way screen connector could be slightly larger (can fab house do countersinks?)
 * could do with decals around tactile switches to make them more visible
 * Holes in front panel for screen mount won't take an M3 screw
