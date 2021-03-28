@@ -19,7 +19,7 @@
 This would remove the need for the Int/Ext switch on the front panel, and would also save the clock source switch (PIN 38 GPIO_20) input though might need the output to be buffered.
 
 * Physical re-design around the [2.4" SPI Touchscreen TFTs](http://www.lcdwiki.com/2.4inch_SPI_Module_ILI9341_SKU:MSP2402)
-This means moving the front panel cutout & soft buttons to the left
+This means moving the front panel cutout & soft buttons to the right to accommodate the connectors on the screen.
 
 * Analogue Input
 We've got no way to record analogue inputs, which seems a bit of an omission
