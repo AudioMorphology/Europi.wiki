@@ -58,7 +58,7 @@ There is enough space on the front panel top accommodate 4 channels each with CV
 
 Having a MOD output on each channel opens a range of creative possibilities - the MOD output could, for example, be assigned to a free-running LFO, with various different shapes (Ramp, triangle, square, sine).
 
-MOD Output could be set on a per-step basis - similar to the CV outputs
+MOD Output could be set on a per-step basis - similar to the CV outputs, with AD or ADSR profiles. Thinking about it, it would be MUCH better to move the existing AD/ADSR profiles from the CV Channel to the MOD channel!
 
 MOD could be set to Euclidian patterns to provide rhythmic emphasis
 
