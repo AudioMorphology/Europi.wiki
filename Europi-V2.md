@@ -60,6 +60,8 @@ Having a MOD output on each channel opens a range of creative possibilities - th
 
 MOD Output could be set on a per-step basis - similar to the CV outputs, with AD or ADSR profiles. Thinking about it, it would be MUCH better to move the existing AD/ADSR profiles from the CV Channel to the MOD channel!
 
+The MOD Thread would need to be **_per-track_**
+
 MOD could be set to Euclidian patterns to provide rhythmic emphasis
 
 MOD could be set randomly per-step
