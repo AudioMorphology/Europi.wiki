@@ -64,4 +64,4 @@ MOD could be set to Euclidian patterns to provide rhythmic emphasis
 
 MOD could be set randomly per-step
 
-I quite like the idea of a free-running LFO - this can be launched as a separate thread, though we need a mechanism for thread termination, setting periodicity etc.
+I quite like the idea of a free-running LFO - this can be launched as a separate thread when the sequencer starts, though we need a mechanism for thread termination, adjusting performance, setting periodicity etc.
