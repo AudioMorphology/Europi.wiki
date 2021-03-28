@@ -5,6 +5,7 @@
 * Holes in front panel for screen mount won't take an M3 screw
 * holes for switch side of encoder too small for leads
 * I had forgotten that the PCF8574 and PCF8574A actually have two different base addresses (0x20 and 0x38)
+* I'd connected the LED outputs of the PCF8574 in reverse order 4,3,2,1 rather then matching the Gate order 1,2,3,4 - easily fixed in software, though a bit annoying.
 
 ### Wishlist of features for Europi Version 2
 
@@ -53,4 +54,14 @@ There is enough space on the front panel top accommodate 4 channels each with CV
 
 **_However_** the MAX5825 only has 2 x Address lines, so the I2C bus can only support 4 of them, so 16 Channels. I need to decide whether this is a significant-enough restriction, or whether to stick with the DAC8574 - this is a 4-Channel device, BUT has a 3-Bit address. ie STILL just 16 channels!
 
- 
+### Thoughts on Modulation
+
+Having a MOD output on each channel opens a range of creative possibilities - the MOD output could, for example, be assigned to a free-running LFO, with various different shapes (Ramp, triangle, square, sine).
+
+MOD Output could be set on a per-step basis - similar to the CV outputs
+
+MOD could be set to Euclidian patterns to provide rhythmic emphasis
+
+MOD could be set randomly per-step
+
+I quite like the idea of a free-running LFO - this can be launched as a separate thread, though we need a mechanism for thread termination, setting periodicity etc.
