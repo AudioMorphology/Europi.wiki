@@ -68,3 +68,7 @@ MOD could be set to Euclidian patterns to provide rhythmic emphasis
 MOD could be set randomly per-step
 
 I quite like the idea of a free-running LFO - this can be launched as a separate thread when the sequencer starts, though we need a mechanism for thread termination, adjusting performance, setting periodicity etc.
+
+### Thoughts on Swing
+
+Swing is an important timing element. The swing implementation in Roger Linn's  
