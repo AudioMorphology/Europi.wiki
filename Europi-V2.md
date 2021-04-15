@@ -71,4 +71,4 @@ I quite like the idea of a free-running LFO - this can be launched as a separate
 
 ### Thoughts on Swing
 
-Swing is an important timing element. The swing implementation in Roger Linn's  
+Swing is an important timing element. The swing implementation in Roger Linn's LM-1 (and MPC etc), is very straightforward (see [Here](Swing)), and should be simple to implement 
