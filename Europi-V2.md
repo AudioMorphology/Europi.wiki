@@ -71,4 +71,4 @@ I quite like the idea of a free-running LFO - this can be launched as a separate
 
 ### Thoughts on Swing
 
-Swing is an important timing element. The swing implementation in Roger Linn's LM-1 (and MPC etc), is very straightforward (see [Here](Swing)), and should be simple to implement 
+Swing is an important timing element. The swing implementation in Roger Linn's LM-1 (and MPC etc), is very straightforward (see [Here](Swing)), and should be simple to implement - we just need to pass a swing percentage to the Gate and Mod threads. The threads themselves can decide whether they are odd or even beats, they know the step length (in ticks), so can delay themselves appropriately.
