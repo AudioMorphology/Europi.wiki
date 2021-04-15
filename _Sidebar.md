@@ -37,3 +37,5 @@
 [Europi Version 2](Europi-V2)
 
 [Creating the front panel](Front-Panel-as-PCB)
+
+[Roger Linn's thoughts on Swing](Swing)
