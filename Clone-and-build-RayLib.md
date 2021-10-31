@@ -12,10 +12,13 @@ Then, clone the Master branch:
 
     sudo git clone https://github.com/raysan5/raylib.git
 
-Finally, build the raylib library itself:
+Finally, build the raylib library itself. Note the PLATFORM= switch will vary depending on the particular Raspberry Pi version you are running. 
+
+For Rasperry Pi Zero,1,2 & 3 
 
     cd raylib/src
     sudo make PLATFORM=PLATFORM_RPI
+
 
 It will print out a lot of warnings (mainly about unused variables) but, if it builds correctly towards the end of the listing it should say:
 
