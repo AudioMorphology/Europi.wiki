@@ -15,7 +15,9 @@ Starting with a new, clean install of Raspbian, perform all the usual steps to g
 * Select Advanced, and enable SPI and I2C
 * Finish and Reboot
 
-Make sure the Pi is connected to the Internet, then run:
+Alternatively, use the Raspberry Pi Imager, which is a free SD Card imager to download and flash the SD Card. One of the advantages of this is that it has a 'Hidden Menu', which you select using Ctrl+Shift+X and which enables you to pre-enable SSH, and WiFi access, which is very handy if you are setting up a Pi in Headless mode.
+
+Once the initial steps are completed, make sure the Pi is connected to the Internet, then run:
 
     sudo apt-get update
     sudo apt-get upgrade (this can take some time)
