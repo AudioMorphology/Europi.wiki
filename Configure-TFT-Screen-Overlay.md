@@ -27,6 +27,8 @@ Scroll down to the bottom of the file, and add the following line beneath the [a
 
     dtoverlay=rpi_display
 
+Save & Exit from the Nano editor using Ctrl-X then Y
+
 Reboot and check that the MAIN HDMI Screen is mirrored to the TFT Screen.
 
 Next:
