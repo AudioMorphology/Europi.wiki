@@ -1,6 +1,6 @@
 Once all of the preceeding steps have been completed, it is time to clone and build the Europi project.
 
-Clone the repository:
+Clone the repository (MAKE SURE you are not still in the /raylib/src sub-directory! :
 
     sudo git clone https://github.com/AudioMorphology/Europi.git
     cd Europi
