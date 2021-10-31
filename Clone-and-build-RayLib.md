@@ -8,9 +8,9 @@ Raylib needs the X11 drivers, so xorg-dev will include everything.
 
     sudo apt-get install xorg-dev
 
-Then, clone the develop branch:
+Then, clone the Master branch:
 
-    sudo git clone -b develop https://github.com/raysan5/raylib.git
+    sudo git clone -b https://github.com/raysan5/raylib.git
 
 Finally, build the raylib library itself:
 
