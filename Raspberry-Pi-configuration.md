@@ -30,11 +30,11 @@ Note: It will need to be re-booted after the firmware update
 
 Install some programs we'll need later:
 
-    Sudo apt-get install i2c-tools libopenal1 libopenal-dev automake libtool cmake libbsd-dev
+    sudo apt-get install i2c-tools libopenal1 libopenal-dev automake libtool cmake libbsd-dev
 
 Install the Kernel Headers (not included in the Lite version of the OS and, seemingly missing from the full Stretch version too)
 
-    Sudo apt-get install libraspberrypi-dev raspberrypi-kernel-headers
+    sudo apt-get install libraspberrypi-dev raspberrypi-kernel-headers
 
 Install the PIGPIO Library:
 
