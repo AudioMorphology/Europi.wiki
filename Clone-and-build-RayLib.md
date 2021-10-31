@@ -14,11 +14,19 @@ Then, clone the Master branch:
 
 Finally, build the raylib library itself. Note the PLATFORM= switch will vary depending on the particular Raspberry Pi version you are running. 
 
-For Rasperry Pi Zero,1,2 & 3 
-
     cd raylib/src
+
+For Raspberry Pi Zero,1,2 & 3 
+
     sudo make PLATFORM=PLATFORM_RPI
 
+For RPi 4 in NATIVE Mode (ie with no desktop running):
+
+    sudo make PLATFORM=PLATFORM_DRM
+
+For RPi 4 running within the default desktop
+
+    sudo make PLATFORM=PLATFORM_DESKTOP GRAPHICS=GRAPHICS_API_OPENGL_21
 
 It will print out a lot of warnings (mainly about unused variables) but, if it builds correctly towards the end of the listing it should say:
 
