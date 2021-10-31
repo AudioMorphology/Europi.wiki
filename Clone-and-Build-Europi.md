@@ -7,7 +7,7 @@ Clone the repository (MAKE SURE you are not still in the /raylib/src sub-directo
 
 Build it - The build command varies depending on the Target Platform:
 
-For Pi Zero,1,2 7 3
+For Pi Zero,1,2 & 3
 
     sudo make PLATFORM=PLATFORM_RPI
 
