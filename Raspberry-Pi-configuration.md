@@ -44,7 +44,7 @@ Install the PIGPIO Library:
     make
     sudo make install    
 
-### Install the TFT screen drive
+### Install the TFT screen driver
 
 In the early versions of Raspbian, small TFT Screens were supported via separate device drivers. Originally this involved re-building the kernel but, since around 2015, these separate drivers are in the Linux Kernel staging tree.
 
