@@ -30,7 +30,7 @@ For RPi 4 running within the default desktop
 
 It will print out a lot of warnings (mainly about unused variables) but, if it builds correctly towards the end of the listing it should say:
 
-libraylib.a generated (static library)!
+raylib static library generated (libraylib.a) in <path>!
 
 Next:
 
