@@ -8,6 +8,11 @@ From reading the documentation, it might reduce the current lag between the HDMI
 
 It also may reduce backward-compatibility with earlier versions of the Raspberry Pi.
 
+Some potential issues are:
+
+* Currently incompatible with touch-screen displays
+* need to disable SPI on the Pi because the fbcp-ili9341 drives the SPI GPIO pins directly
+
 Github repository is here:
 
     https://github.com/juj/fbcp-ili9341 
