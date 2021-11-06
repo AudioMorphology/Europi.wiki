@@ -28,6 +28,25 @@ make sure the Pi is on the latest firmware:
 
 Note: It will need to be re-booted after the firmware update
 
+Enable the SPI and I2C busses, abd set the I2C Bus to its maximum baud rate of 400KHz
+
+    sudo nano /boot/config.txt
+
+Find and uncomment the following lines:
+
+    dtparam=spi=on
+    dtparam=i2c_arm=on
+
+and add the following at the end of the second of those: 
+
+    dtparam=i2c_arm=on,i2c_arm_baudrate=400000
+
+Check that the SPI and I2C busses are enabled:
+
+The following will list all devices on the I2C bus, which is handy when fault-finding connectivity to I2C devices.
+
+    i2cdetect -y 1
+
 Install some programs we'll need later:
 
     sudo apt-get install i2c-tools libopenal1 libopenal-dev automake libtool cmake libbsd-dev
