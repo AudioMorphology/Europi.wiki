@@ -37,7 +37,7 @@ Find and uncomment the following lines:
     dtparam=spi=on
     dtparam=i2c_arm=on
 
-and add the following at the end of the second of those: 
+and add the following at the end of the second of those. This sets the I2C bus speed to its maximum value of 400KHz: 
 
     dtparam=i2c_arm=on,i2c_arm_baudrate=400000
 
