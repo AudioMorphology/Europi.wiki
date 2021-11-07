@@ -29,7 +29,7 @@ _On a Raspberry Pi 4 or 400_, enable the VC4 V3D driver on top of the dispmanx d
 
 On all RPi versions scroll down to the bottom of the file, and add the following line beneath the [all] section:
 
-    dtoverlay=rpi_display
+    dtoverlay=rpi-display
 
 Save & Exit from the Nano editor using Ctrl-X then Y
 
