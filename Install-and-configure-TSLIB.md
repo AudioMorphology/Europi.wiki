@@ -71,27 +71,27 @@ First find out what event the touchscreen is generating run either of the follow
     sudo evemu-record
     sudo evetest
 
-It should list ADS7846 Touchscreen as generating an event under /dev/input/  eg event2. Note the event number, and include it in the following:
-
-    sudo TSLIB_FBDEVICE=/dev/fb0 TSLIB_TSDEVICE=/dev/input/event2 /usr/local/bin/ts_calibrate
+It should list ADS7846 Touchscreen as generating an event under /dev/input/  eg event2. Note the event number.
 
 The **ts_calibrate** procedure can be run as often as you like, and it is particularly important to do so if the on-screen cursor doesn't seem to align accurately with the point you touched. **Note:** if you are running ts_uinput as a daemon you will need to stop and re-start it following a re-calibration, as the calibration data is only read once when ts_uinput loads.
 
 I found I needed to explicitly specify the location for the various parameters when running both **ts_calibrate** and **ts_uinput**
 
-The important aspects of the following command string are that our Touchscreen appears to the Pi as /dev/fb1 and its raw event stream is available as /dev/input/event3 **Note:** these may vary if you are compiling and using the code in an environment other than with the usual Europi hardware (Eg., with a variety of USB devices attached to the Pi).
+The important aspects of the following command string are that our Touchscreen appears to the Pi as /dev/fb1 and its raw event stream is available as whatever was listed by running evtest (above) **Note:** these may vary if you are compiling and using the code in an environment other than with the usual Europi hardware (Eg., with a variety of USB devices attached to the Pi).
 
-    sudo TSLIB_FBDEVICE=/dev/fb1 TSLIB_TSDEVICE=/dev/input/event3 TSLIB_CALIBFILE=/etc/pointercal TSLIB_CONFFILE=/etc/ts.conf TSLIB_PLUGINDIR=/usr/local/lib/ts ts_calibrate
+**To Run ts_calibrate** enter the following, which explicitly defines the various parameters:
+
+    sudo TSLIB_FBDEVICE=/dev/fb1 TSLIB_TSDEVICE=/dev/input/event2 TSLIB_CALIBFILE=/etc/pointercal TSLIB_CONFFILE=/etc/ts.conf TSLIB_PLUGINDIR=/usr/local/lib/ts /usr/local/bin/ts_calibrate
 
 The Calibration procedure is very straightforward, and just involves tapping on the screen as each of the 5 crosses is displayed.
 
 Once calibrated, the touchscreen can be tested using:
 
-    sudo TSLIB_FBDEVICE=/dev/fb1 TSLIB_TSDEVICE=/dev/input/event3 TSLIB_CALIBFILE=/etc/pointercal TSLIB_CONFFILE=/etc/ts.conf TSLIB_PLUGINDIR=/usr/local/lib/ts ts_test
+    sudo TSLIB_FBDEVICE=/dev/fb1 TSLIB_TSDEVICE=/dev/input/event2 TSLIB_CALIBFILE=/etc/pointercal TSLIB_CONFFILE=/etc/ts.conf TSLIB_PLUGINDIR=/usr/local/lib/ts /usr/local/bin/ts_test
 
 Then,to create the input event stream that is going to be read by RayLib, run the following:
 
-    sudo TSLIB_FBDEVICE=/dev/fb1 TSLIB_TSDEVICE=/dev/input/event3 TSLIB_CALIBFILE=/etc/pointercal TSLIB_CONFFILE=/etc/ts.conf TSLIB_PLUGINDIR=/usr/local/lib/ts ts_uinput -v -n europi -d
+    sudo TSLIB_FBDEVICE=/dev/fb1 TSLIB_TSDEVICE=/dev/input/event2 TSLIB_CALIBFILE=/etc/pointercal TSLIB_CONFFILE=/etc/ts.conf TSLIB_PLUGINDIR=/usr/local/lib/ts ts_uinput -v -n europi -d
 
 The arguments at the end are as follows:
 
@@ -109,7 +109,7 @@ Finally, to launch ts_uinput as a daemon at boot time edit /etc/rc.local
 
 and add the following line just above the section that prints the IP address:
 
-    TSLIB_FBDEVICE=/dev/fb1 TSLIB_TSDEVICE=/dev/input/event3 TSLIB_CALIBFILE=/etc/pointercal TSLIB_CONFFILE=/etc/ts.conf TSLIB_PLUGINDIR=/usr/local/lib/ts ts_uinput -v -n europi -d
+    TSLIB_FBDEVICE=/dev/fb1 TSLIB_TSDEVICE=/dev/input/event2 TSLIB_CALIBFILE=/etc/pointercal TSLIB_CONFFILE=/etc/ts.conf TSLIB_PLUGINDIR=/usr/local/lib/ts ts_uinput -v -n europi -d
 
 Next:
 
