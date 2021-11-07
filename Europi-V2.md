@@ -7,6 +7,7 @@
 * holes for switch side of encoder too small for leads
 * I had forgotten that the PCF8574 and PCF8574A actually have two different base addresses (0x20 and 0x38)
 * I'd connected the LED outputs of the PCF8574 in reverse order 4,3,2,1 rather then matching the Gate order 1,2,3,4 - easily fixed in software, though a bit annoying.
+* Need a jumper to (optionally) power the Pi from the Europi 5v regulator
 
 ### Wishlist of features for Europi Version 2
 
