@@ -66,13 +66,14 @@ This file doesn't need to be edited manually. Instead, calibration data is captu
 
 ##Running ts_calibrate
 
-First find out what event the touchscreen is generating
+First find out what event the touchscreen is generating run either of the following
 
     sudo evemu-record
+    sudo evetest
 
-It should list ADS7846 Touchscreen as generating an event under /dev/input/  eg event2. Note the event number, and export it:
+It should list ADS7846 Touchscreen as generating an event under /dev/input/  eg event2. Note the event number, and include it in the following:
 
-    export TSLIB_DEVICE=/dev/input/event2
+    sudo TSLIB_FBDEVICE=/dev/fb0 TSLIB_TSDEVICE=/dev/input/event2 /usr/local/bin/ts_calibrate
 
 The **ts_calibrate** procedure can be run as often as you like, and it is particularly important to do so if the on-screen cursor doesn't seem to align accurately with the point you touched. **Note:** if you are running ts_uinput as a daemon you will need to stop and re-start it following a re-calibration, as the calibration data is only read once when ts_uinput loads.
 
