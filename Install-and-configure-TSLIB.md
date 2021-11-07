@@ -14,7 +14,7 @@ To build **tslib** on a Raspberry Pi, you will need automake and libtool. If you
 
 I also found that cloning and building tslib didn't create the default configuration file /etc/ts.conf so it is easier to simply install it:
 
-    sudo apt-get install ts-lib
+    sudo apt-get install evtest libts0 ts-lib
 
 ## Clone the tslib repository
 
