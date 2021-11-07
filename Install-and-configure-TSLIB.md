@@ -69,7 +69,7 @@ This file doesn't need to be edited manually. Instead, calibration data is captu
 First find out what event the touchscreen is generating run either of the following
 
     sudo evemu-record
-    sudo evetest
+    sudo evtest
 
 It should list ADS7846 Touchscreen as generating an event under /dev/input/  eg event2. Note the event number.
 
