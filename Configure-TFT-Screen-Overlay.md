@@ -27,9 +27,9 @@ _On a Raspberry Pi 4 or 400_, enable the VC4 V3D driver on top of the dispmanx d
 
     dtoverlay=vc4-fkms-v3d
 
-On all RPi versions scroll down to the bottom of the file, and add the following line beneath the [all] section:
+On all RPi versions scroll down to the bottom of the file, and add the following line beneath the [all] section. Note that the rotate=180 is due to the orientation of the screen within the Europi hardware.
 
-    dtoverlay=rpi-display
+    dtoverlay=rpi-display,rotate=180
 
 Save & Exit from the Nano editor using Ctrl-X then Y
 
