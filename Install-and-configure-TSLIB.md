@@ -64,7 +64,7 @@ This file doesn't need to be edited manually. Instead, calibration data is captu
 
     sudo touch /etc/pointercal
 
-##Running ts_calibrate
+## Running ts_calibrate
 
 First find out what event the touchscreen is generating run either of the following
 
