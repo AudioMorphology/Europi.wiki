@@ -23,7 +23,11 @@ By decompiling this, you can see the actual pin assignments
 
     sudo nano /boot/config.txt
 
-Scroll down to the bottom of the file, and add the following line beneath the [all] section:
+_On a Raspberry Pi 4 or 400_, enable the VC4 V3D driver on top of the dispmanx dispplay stack:
+
+    dtoverlay=vc4-fkms-v3d
+
+On all RPi versions scroll down to the bottom of the file, and add the following line beneath the [all] section:
 
     dtoverlay=rpi_display
 
