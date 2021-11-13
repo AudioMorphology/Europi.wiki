@@ -34,10 +34,10 @@ On all RPi versions scroll down to the bottom of the file, and add the following
 Set the default screen resolution to the same aspect ratio as the TFT screen: 
 
     framebuffer_width=1200
-    framebuffer_height=960
+    framebuffer_height=800
     hdmi_group=2
     hdmi_mode=32
-    hdmi_cvt 1200 60 1 0 0 0
+    hdmi_cvt 1200 800 1 0 0 0
 
 Save & Exit from the Nano editor using Ctrl-X then Y
 
