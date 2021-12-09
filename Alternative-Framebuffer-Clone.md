@@ -11,8 +11,8 @@ It also may reduce backward-compatibility with earlier versions of the Raspberry
 Some potential issues are:
 
 * Currently incompatible with touch-screen displays, because:
-* * the fbcp-ili9341 driver drives the SPI GPIO pins directly, so requires SPI to be disabled
-* * The ADS7846 touch-screen controller utilises the SPI interface 
+  * the fbcp-ili9341 driver drives the SPI GPIO pins directly, so requires SPI to be disabled
+  * The ADS7846 touch-screen controller utilises the SPI interface 
 
 
 Github repository is here:
