@@ -2,7 +2,7 @@ RayLib is a graphics library developed by [RaySan5](https://github.com/raysan5/r
 
 However, due to its speed and simplicity, it is ideally suited to an application such as this, so the Europi GUI makes extensive use of the 2D Graphics, Touchscreen, Gesture & Text capabilities of RayLib.
 
-Running the following instructions from a Raspberry Pi console will download and build the RayLib libraries. Note that we are cloning the 'develop' branch rather than the current master. The develop branch is usually kept up to date with the latest changes, whereas the master branch can lag some way behind and include bugs that have already been fixed in develop.
+Running the following instructions from a Raspberry Pi console will download and build the RayLib libraries. 
 
 Raylib needs the X11 drivers, so xorg-dev will include everything. 
 
